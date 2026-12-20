@@ -44,8 +44,8 @@ modules:
           - -DCMAKE_BUILD_TYPE=Release
         sources:
           - type: archive
-            url: https://github.com/KhronosGroup/Vulkan-Tools/archive/v1.4.369/Vulkan-Tools-1.4.369.tar.gz
-            sha256: d935b07da670ca0668d273ac512e6dfd3ba75dee5ed7ae8cb7dc1dc88537fa11
+            url: https://github.com/KhronosGroup/Vulkan-Tools/archive/v1.4.371/Vulkan-Tools-1.4.371.tar.gz
+            sha256: af07828b7aab568331a59180e80bdef2944417a1d25aa99ad7ec0f9860a51907
 #           x-checker-data:
 #             type: anitya
 #             project-id: 242111
@@ -56,8 +56,8 @@ modules:
             buildsystem: cmake-ninja
             sources:
               - type: archive
-                url: https://github.com/KhronosGroup/Vulkan-Headers/archive/v1.4.369/Vulkan-Headers-v1.4.369.tar.gz
-                sha256: a63c6efc6f611e46aa83d65947398d548a718d3a32075e7b2238a930b3a42ced
+                url: https://github.com/KhronosGroup/Vulkan-Headers/archive/v1.4.371/Vulkan-Headers-v1.4.371.tar.gz
+                sha256: 8f420e53af977e012041f73eb30015bdde48445bfa5661a640ba2e977d091c20
 
       - name: mesa-demos
         buildsystem: meson
